@@ -2,7 +2,7 @@
 
 Count and measure connected objects.
 
-[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation)
+[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation) | [Numerical results and CSV](Analysis.md)
 
 ## Install
 
@@ -34,7 +34,21 @@ Objects shows full shapes. Centroids marks geometric centres. Centers of mass we
 
 Draw two separate filled white squares on black, away from the border. With threshold 128 and permissive filters expect two labels. Connecting them with a white line should produce one.
 
+### Example output
+
+Expect four objects with 192 voxels each. Raising the threshold to 125 keeps only the two brightest blocks.
+
+| Volume (pixel^3) | Nb of obj. voxels | IntDen | Mean |
+| --- | --- | --- | --- |
+| 192 | 192 | 9600 | 50 |
+| 192 | 192 | 19200 | 100 |
+| 192 | 192 | 38400 | 200 |
+
+[Reproduce this table with the practice script](Analysis.md#worked-example).
+
 ## Automation
+
+[Run a self-contained Groovy example and export measurements](Analysis.md).
 
 Open **Plugins > New > Macro** in Fiji. Activate the 8-bit stack before running. Paste the command and choose **Run**.
 
